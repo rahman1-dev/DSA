@@ -44,3 +44,9 @@
 // let a = 4563;
 // console.log(a % 10); // This will retursn the last digit -3
 // console.log(a % 100); // This will return the last two digit -63
+
+const users = {
+    name: "sufiyan",
+    course: "BCA",
+    Skills: "full stack developer",
+}
