@@ -105,20 +105,50 @@
 // console.log(reverseNum);
 
 // strong number
-let n = Number(prompt("Give any no. for strong number")); //413
-let sum = 0;
-let copy = n;
-while (n > 0) {
-  let rem = n % 10;
-  let fact = 1;
-  for (let i = 1; i <= rem; i++) {
-    fact = fact * i;
-  }
-  sum += fact;
-  n = Math.floor(n / 10);
-}
-if (sum === copy) {
-  console.log("The number is strong num", sum);
-} else {
-  console.log("Not strong number");
-}
+// let n = Number(prompt("Give any no. for strong number")); //413
+// let sum = 0;
+// let copy = n;
+// while (n > 0) {
+//   let rem = n % 10;
+//   let fact = 1;
+//   for (let i = 1; i <= rem; i++) {
+//     fact = fact * i;
+//   }
+//   sum += fact;
+//   n = Math.floor(n / 10);
+// }
+// if (sum === copy) {
+//   console.log("The number is strong num", sum);
+// } else {
+//   console.log("Not strong number");
+// }
+
+// do-while loop
+// let pr = prompt("Enter hello , to exit write (exit)");
+// do {
+//   let pr = prompt("Enter hello , to exit write (exit)");
+//   if (pr === "exit") {
+//     console.log("Entered exit");
+//     break;
+//   }
+//   console.log(pr);
+// } while (pr !== "exit");
+
+//Guessing the number
+// let randNum = Math.floor(Math.random() * 100) + 1;
+
+// let guess = 0;
+// while (guess !== randNum) {
+//   guess = Number(prompt("Enter any number:"));
+//   if (isNaN(guess) || guess < 1 || guess > 100) {
+//     console.log("Invalid number");
+//     continue;
+//   }
+//   if (guess > randNum) {
+//     console.log("too high");
+//   } else if (guess < randNum) {
+//     console.log("too low");
+//   } else {
+//     console.log("You won");
+//   }
+// }
